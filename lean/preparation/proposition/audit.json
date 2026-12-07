@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At i=0 the parameter is zero, giving a single current bit and numerator nine, hence period three.",
+      "clause": "period-formula",
+      "conclusion": "For every nonnegative integer i, the least positive return time P(k) of the two-layer configuration with parameter k satisfies 3 P(2i) = 2·4^(2i+2) − 7·4^(i+1) + 5.",
+      "definitions": "The memory bit is the delta at zero. The current bits equal one at -k,-k+2,...,k, exactly the centered word 1(01)^k. The two-layer local update is equation (1) with the truth table in Table 1.",
+      "dependencies": "The target uses Mathlib function iteration via Function.minimalPeriod, integer coordinates, decidable Boolean tests and elementary arithmetic. It has no conjectural dependencies.",
+      "hypotheses": "Every index i is nonnegative and the spatial coordinate is any integer. The specified initial pair has finite support. Theorem 1 ensures it has a least positive return time.",
+      "nonvacuity": "The index zero is admissible and gives an explicit finite configuration with the memory bit at the origin.",
+      "quantifiers": "i ranges over all naturals including zero; the orbit is on the full integer lattice, with no finite ring assumption.",
+      "scope_and_credit": "All indices in the printed conjecture are included. Formenti and Kamilya give a conjectural formula, supported in the article by experiments.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cf60f117320d691ba8ae49cd7e9878baad08cd326fb0183072a6c5ff6a715f5c",
+  "repository": "lean4human/L4H-20261207-135214-8177-RESOCA115EvenAlternatingWordPeriods",
+  "reviewer_operation": "site-review-9QDr099t7vBVWtMV6D0olcY5csWkDi6KRswXwX5Uv1k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Read the opening paragraph of section 6, the local rule and Table 1, and the numbered conjecture in section 6.3. Compared the actual frozen Target.lean and manuscript with the finite centered initial pair, parity, index range and formula. Multiply the source equality by three in the integers to preserve the exact rational numerator. The seed parameter is 2i.",
+  "source_digest": "ea9400d0c887261e8928b0eaca7ce8263c4e782668295aed3f37dd79ba24f9c1",
+  "target_id": "proposition"
+}
