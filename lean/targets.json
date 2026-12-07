@@ -9,5 +9,34 @@
   "harness_revision": "66556b0dfdcccd410e160362aab8b2c16217be07",
   "repository": "lean4human/L4H-20261207-135214-8177-RESOCA115EvenAlternatingWordPeriods",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer i, the least positive return time P(k) of the two-layer configuration with parameter k satisfies 3 P(2i) = 2·4^(2i+2) − 7·4^(i+1) + 5.",
+          "title": "Formenti–Kamilya Conjecture 3 on the even-index periods of the 1(01)^k family for RESOCA 115",
+          "value": "The proposed formula would give the exact least period for every even word parameter, extending the experimental observations to an infinite family."
+        },
+        "zh": {
+          "statement": "对每个非负整数 i，参数为 k 的双层构型的最小正返回时间 P(k) 满足 3 P(2i) = 2·4^(2i+2) − 7·4^(i+1) + 5。",
+          "title": "Formenti–Kamilya 关于可逆二阶元胞自动机 115 的 1(01)^k 构型族偶数指标最小周期猜想（猜想 3）",
+          "value": "该公式若成立，便可对每个偶数指标直接计算最小周期，把论文的实验观察推广到整个无穷子族。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Enrico Formenti",
+          "Supreeti Kamilya"
+        ],
+        "locator": "§6 introduction, p. 101, and §6.3, Conjecture 3, p. 102.",
+        "path": "README.md",
+        "prior_credit": "Formenti and Kamilya state this formula as Conjecture 3 after computational observations. Theorem 1 in the paper gives periodicity for every finite configuration.",
+        "revision": "c9962751d1d25d1202a16b5b0148bdba303019db",
+        "sha256": "ea9400d0c887261e8928b0eaca7ce8263c4e782668295aed3f37dd79ba24f9c1"
+      },
+      "state": "preparing",
+      "target_digest": "0b616ed1181560bfd4795e9d4b03738bc7bc56758fc2c182058116a98570016a"
+    }
+  }
 }
